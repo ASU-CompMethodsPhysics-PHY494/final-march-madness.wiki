@@ -6,5 +6,7 @@ I am assuming that for each game there is a certain probability for a team to wi
 
 To determine what teams we would bet for, I imagine we could run the simulation many times and get a distribution of championships won. I believe this would look like a Gaussian distribution? 
 
-It would be cool if we can apply some statistical mechanics to this. Maybe we can use analogs of concepts and apply them here? I have no idea about how far we can take this project, but I am excited to see!
+I believe the implementation of this project would be mostly around classes and objects. As it can be seen in the Parameter's section, there can be both static and evolving parameters in this simulation. The static parameters could probably be stored as variable constants in the class, and whenever you say, for example, "UCLA", it automatically loads the static parameters for UCLA. The evolving parameters can probably be handled outside the class.
+To compare the teams we can maybe create some score system so that a team can have that score, which would be compared to another team's score. A public class function would probably be in charge of extracting this raw score, which could then be normalized for probability's sake through another function. 
 
+It would be cool if we can connect some statistical mechanics to this. Maybe we can use analogs of concepts and apply them here? I have no idea about how far we can take this project, but I am excited to see!
