@@ -1,0 +1,1 @@
+Use a scipy optimizer to determine the weights that will maximize the amount of times that Villanova wins this year.
